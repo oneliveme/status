@@ -21,7 +21,7 @@ sites:
   - name: One Live Network
     url: https://sup.live.net.co/
   - name: One Live Profile
-    url: https://me.live.net.co/
+    url: https://profile.live.net.co/
   - name: One Live Sync
     url: https://sync.live.net.co/
   - name: One Live Places
@@ -78,13 +78,6 @@ sites:
     url: https://wss.cpatake.boo
     headers:
       - "User-Agent: ClubPenguinAtakeApp/STATUSCHECK"
-  - name: Club Penguin Atake Chat Services
-    url: https://chat.cpatake.boo
-  - name: Club Penguin Atake TV - Video CDN
-    url: https://cdn.tv.cpatake.boo/
-    expectedStatusCodes:
-      - 200
-      - 403
   - name: Club Penguin Atake - Legacy CDN
     url: https://legacy.cdns.cpatake.boo/
     headers:
