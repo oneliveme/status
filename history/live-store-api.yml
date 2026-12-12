@@ -1,7 +1,7 @@
 url: https://store-api.live.net.co/info
-status: down
-code: 403
-responseTime: 115
-lastUpdated: 2026-12-11T20:23:24.474Z
+status: up
+code: 200
+responseTime: 373
+lastUpdated: 2026-12-12T10:36:16.540Z
 startTime: 2024-12-23T23:25:42.370Z
 generator: Upptime <https://github.com/upptime/upptime>
