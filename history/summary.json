@@ -6,10 +6,10 @@
     "slug": "website",
     "status": "down",
     "uptime": "99.74%",
-    "uptimeDay": "74.35%",
-    "uptimeWeek": "93.58%",
-    "uptimeMonth": "95.12%",
-    "uptimeYear": "99.28%",
+    "uptimeDay": "70.03%",
+    "uptimeWeek": "92.96%",
+    "uptimeMonth": "94.98%",
+    "uptimeYear": "99.26%",
     "time": 217,
     "timeDay": 85,
     "timeWeek": 133,
@@ -26,7 +26,7 @@
       "2026-12-11": 219,
       "2026-12-18": 278,
       "2026-12-20": 364,
-      "2026-12-21": 5
+      "2026-12-21": 67
     }
   },
   {
@@ -36,10 +36,10 @@
     "slug": "help-desk",
     "status": "down",
     "uptime": "99.74%",
-    "uptimeDay": "74.37%",
-    "uptimeWeek": "93.58%",
-    "uptimeMonth": "95.12%",
-    "uptimeYear": "99.28%",
+    "uptimeDay": "70.05%",
+    "uptimeWeek": "92.97%",
+    "uptimeMonth": "94.98%",
+    "uptimeYear": "99.26%",
     "time": 89,
     "timeDay": 50,
     "timeWeek": 146,
@@ -56,7 +56,7 @@
       "2026-12-11": 219,
       "2026-12-18": 278,
       "2026-12-20": 364,
-      "2026-12-21": 5
+      "2026-12-21": 67
     }
   },
   {
@@ -65,11 +65,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/protected.fullmoon.dev.ico",
     "slug": "protected",
     "status": "down",
-    "uptime": "99.86%",
-    "uptimeDay": "74.39%",
-    "uptimeWeek": "93.59%",
-    "uptimeMonth": "95.13%",
-    "uptimeYear": "99.59%",
+    "uptime": "99.85%",
+    "uptimeDay": "70.08%",
+    "uptimeWeek": "92.97%",
+    "uptimeMonth": "94.98%",
+    "uptimeYear": "99.58%",
     "time": 618,
     "timeDay": 339,
     "timeWeek": 612,
@@ -83,7 +83,7 @@
       "2026-12-11": 219,
       "2026-12-18": 278,
       "2026-12-20": 364,
-      "2026-12-21": 5
+      "2026-12-21": 67
     }
   },
   {
@@ -92,11 +92,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/dev.live.net.co.ico",
     "slug": "one-live-developer-centre",
     "status": "down",
-    "uptime": "98.27%",
-    "uptimeDay": "74.42%",
-    "uptimeWeek": "93.59%",
-    "uptimeMonth": "95.13%",
-    "uptimeYear": "98.27%",
+    "uptime": "98.25%",
+    "uptimeDay": "70.10%",
+    "uptimeWeek": "92.98%",
+    "uptimeMonth": "94.99%",
+    "uptimeYear": "98.25%",
     "time": 542,
     "timeDay": 232,
     "timeWeek": 477,
@@ -123,7 +123,7 @@
       "2026-12-11": 218,
       "2026-12-18": 277,
       "2026-12-20": 364,
-      "2026-12-21": 5
+      "2026-12-21": 67
     }
   },
   {
@@ -132,11 +132,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/id.live.net.co.ico",
     "slug": "one-live-id-service",
     "status": "down",
-    "uptime": "99.44%",
-    "uptimeDay": "74.45%",
-    "uptimeWeek": "93.60%",
-    "uptimeMonth": "95.13%",
-    "uptimeYear": "99.27%",
+    "uptime": "99.43%",
+    "uptimeDay": "70.13%",
+    "uptimeWeek": "92.98%",
+    "uptimeMonth": "94.99%",
+    "uptimeYear": "99.26%",
     "time": 568,
     "timeDay": 189,
     "timeWeek": 457,
@@ -159,7 +159,7 @@
       "2026-12-11": 218,
       "2026-12-18": 277,
       "2026-12-20": 363,
-      "2026-12-21": 5
+      "2026-12-21": 67
     }
   },
   {
@@ -213,11 +213,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/sup.live.net.co.ico",
     "slug": "one-live-network",
     "status": "down",
-    "uptime": "98.18%",
-    "uptimeDay": "74.49%",
-    "uptimeWeek": "93.61%",
-    "uptimeMonth": "93.99%",
-    "uptimeYear": "98.18%",
+    "uptime": "98.14%",
+    "uptimeDay": "70.18%",
+    "uptimeWeek": "92.99%",
+    "uptimeMonth": "93.85%",
+    "uptimeYear": "98.14%",
     "time": 946,
     "timeDay": 255,
     "timeWeek": 649,
@@ -233,7 +233,7 @@
       "2026-12-11": 218,
       "2026-12-18": 277,
       "2026-12-20": 363,
-      "2026-12-21": 4
+      "2026-12-21": 66
     }
   },
   {
@@ -242,11 +242,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/profile.live.net.co.ico",
     "slug": "one-live-profile",
     "status": "down",
-    "uptime": "75.95%",
-    "uptimeDay": "74.52%",
-    "uptimeWeek": "93.61%",
+    "uptime": "75.92%",
+    "uptimeDay": "70.20%",
+    "uptimeWeek": "93.00%",
     "uptimeMonth": "27.51%",
-    "uptimeYear": "75.95%",
+    "uptimeYear": "75.92%",
     "time": 1776,
     "timeDay": 690,
     "timeWeek": 1525,
@@ -284,7 +284,7 @@
       "2026-11-16": 383,
       "2026-12-18": 277,
       "2026-12-20": 363,
-      "2026-12-21": 4
+      "2026-12-21": 66
     }
   },
   {
@@ -293,11 +293,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/sync.live.net.co.ico",
     "slug": "one-live-sync",
     "status": "down",
-    "uptime": "96.63%",
-    "uptimeDay": "74.54%",
-    "uptimeWeek": "93.62%",
-    "uptimeMonth": "94.00%",
-    "uptimeYear": "96.63%",
+    "uptime": "96.59%",
+    "uptimeDay": "70.23%",
+    "uptimeWeek": "93.00%",
+    "uptimeMonth": "93.86%",
+    "uptimeYear": "96.59%",
     "time": 1796,
     "timeDay": 684,
     "timeWeek": 1616,
@@ -315,7 +315,7 @@
       "2026-12-11": 217,
       "2026-12-18": 277,
       "2026-12-20": 363,
-      "2026-12-21": 4
+      "2026-12-21": 66
     }
   },
   {
@@ -352,11 +352,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/store.live.net.co.ico",
     "slug": "live-store-website",
     "status": "down",
-    "uptime": "98.63%",
-    "uptimeDay": "74.57%",
-    "uptimeWeek": "93.62%",
-    "uptimeMonth": "93.03%",
-    "uptimeYear": "98.10%",
+    "uptime": "98.62%",
+    "uptimeDay": "70.26%",
+    "uptimeWeek": "93.01%",
+    "uptimeMonth": "92.89%",
+    "uptimeYear": "98.09%",
     "time": 650,
     "timeDay": 142,
     "timeWeek": 1949,
@@ -394,7 +394,7 @@
       "2026-12-11": 217,
       "2026-12-18": 277,
       "2026-12-20": 363,
-      "2026-12-21": 3
+      "2026-12-21": 66
     }
   },
   {
@@ -404,10 +404,10 @@
     "slug": "live-store-dev-center",
     "status": "down",
     "uptime": "97.95%",
-    "uptimeDay": "74.59%",
-    "uptimeWeek": "93.63%",
-    "uptimeMonth": "93.04%",
-    "uptimeYear": "97.24%",
+    "uptimeDay": "70.28%",
+    "uptimeWeek": "93.01%",
+    "uptimeMonth": "92.89%",
+    "uptimeYear": "97.23%",
     "time": 560,
     "timeDay": 179,
     "timeWeek": 1943,
@@ -450,7 +450,7 @@
       "2026-12-11": 217,
       "2026-12-18": 276,
       "2026-12-20": 363,
-      "2026-12-21": 3
+      "2026-12-21": 65
     }
   },
   {
@@ -459,11 +459,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/store-api.live.net.co.ico",
     "slug": "live-store-api",
     "status": "down",
-    "uptime": "98.84%",
-    "uptimeDay": "74.62%",
-    "uptimeWeek": "93.63%",
-    "uptimeMonth": "94.01%",
-    "uptimeYear": "98.93%",
+    "uptime": "98.83%",
+    "uptimeDay": "70.31%",
+    "uptimeWeek": "93.02%",
+    "uptimeMonth": "93.86%",
+    "uptimeYear": "98.92%",
     "time": 459,
     "timeDay": 178,
     "timeWeek": 411,
@@ -488,7 +488,7 @@
       "2026-12-11": 217,
       "2026-12-18": 276,
       "2026-12-20": 362,
-      "2026-12-21": 3
+      "2026-12-21": 65
     }
   },
   {
@@ -544,11 +544,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/zinc.onelive.me.ico",
     "slug": "live-store-public-api-zinc",
     "status": "down",
-    "uptime": "98.49%",
-    "uptimeDay": "74.64%",
-    "uptimeWeek": "93.64%",
-    "uptimeMonth": "94.01%",
-    "uptimeYear": "98.49%",
+    "uptime": "98.47%",
+    "uptimeDay": "70.33%",
+    "uptimeWeek": "93.02%",
+    "uptimeMonth": "93.87%",
+    "uptimeYear": "98.47%",
     "time": 868,
     "timeDay": 347,
     "timeWeek": 829,
@@ -566,7 +566,7 @@
       "2026-12-11": 216,
       "2026-12-18": 276,
       "2026-12-20": 362,
-      "2026-12-21": 3
+      "2026-12-21": 65
     }
   },
   {
@@ -594,10 +594,10 @@
     "slug": "club-penguin-atake-website",
     "status": "down",
     "uptime": "97.75%",
-    "uptimeDay": "74.66%",
-    "uptimeWeek": "93.64%",
-    "uptimeMonth": "95.15%",
-    "uptimeYear": "97.79%",
+    "uptimeDay": "70.35%",
+    "uptimeWeek": "93.03%",
+    "uptimeMonth": "95.01%",
+    "uptimeYear": "97.78%",
     "time": 260,
     "timeDay": 84,
     "timeWeek": 198,
@@ -627,7 +627,7 @@
       "2026-12-11": 216,
       "2026-12-18": 276,
       "2026-12-20": 362,
-      "2026-12-21": 3
+      "2026-12-21": 65
     }
   },
   {
@@ -636,11 +636,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/as1.cpatake.boo.ico",
     "slug": "club-penguin-atake-as-1",
     "status": "down",
-    "uptime": "95.89%",
-    "uptimeDay": "74.69%",
-    "uptimeWeek": "93.65%",
-    "uptimeMonth": "95.15%",
-    "uptimeYear": "97.63%",
+    "uptime": "95.88%",
+    "uptimeDay": "70.38%",
+    "uptimeWeek": "93.03%",
+    "uptimeMonth": "95.01%",
+    "uptimeYear": "97.62%",
     "time": 630,
     "timeDay": 99,
     "timeWeek": 189,
@@ -675,7 +675,7 @@
       "2026-12-11": 216,
       "2026-12-18": 276,
       "2026-12-20": 362,
-      "2026-12-21": 3
+      "2026-12-21": 65
     }
   },
   {
@@ -684,11 +684,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/as2.cpatake.boo.ico",
     "slug": "club-penguin-atake-as-2",
     "status": "down",
-    "uptime": "95.40%",
-    "uptimeDay": "74.71%",
-    "uptimeWeek": "93.66%",
-    "uptimeMonth": "95.15%",
-    "uptimeYear": "97.64%",
+    "uptime": "95.39%",
+    "uptimeDay": "70.40%",
+    "uptimeWeek": "93.04%",
+    "uptimeMonth": "95.01%",
+    "uptimeYear": "97.63%",
     "time": 625,
     "timeDay": 93,
     "timeWeek": 209,
@@ -722,7 +722,7 @@
       "2026-12-11": 216,
       "2026-12-18": 275,
       "2026-12-20": 362,
-      "2026-12-21": 2
+      "2026-12-21": 65
     }
   },
   {
@@ -731,11 +731,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/as3.cpatake.boo.ico",
     "slug": "club-penguin-atake-as-3",
     "status": "down",
-    "uptime": "96.26%",
-    "uptimeDay": "74.74%",
-    "uptimeWeek": "93.66%",
-    "uptimeMonth": "95.16%",
-    "uptimeYear": "97.64%",
+    "uptime": "96.25%",
+    "uptimeDay": "70.43%",
+    "uptimeWeek": "93.05%",
+    "uptimeMonth": "95.02%",
+    "uptimeYear": "97.63%",
     "time": 712,
     "timeDay": 105,
     "timeWeek": 220,
@@ -769,7 +769,7 @@
       "2026-12-11": 215,
       "2026-12-18": 275,
       "2026-12-20": 361,
-      "2026-12-21": 2
+      "2026-12-21": 64
     }
   },
   {
@@ -778,11 +778,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/app.cpatake.boo.ico",
     "slug": "club-penguin-atake-app",
     "status": "down",
-    "uptime": "98.47%",
-    "uptimeDay": "74.76%",
-    "uptimeWeek": "93.67%",
-    "uptimeMonth": "95.16%",
-    "uptimeYear": "97.81%",
+    "uptime": "98.46%",
+    "uptimeDay": "70.46%",
+    "uptimeWeek": "93.05%",
+    "uptimeMonth": "95.02%",
+    "uptimeYear": "97.80%",
     "time": 240,
     "timeDay": 136,
     "timeWeek": 235,
@@ -810,7 +810,7 @@
       "2026-12-11": 215,
       "2026-12-18": 275,
       "2026-12-20": 361,
-      "2026-12-21": 2
+      "2026-12-21": 64
     }
   },
   {
@@ -819,11 +819,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/tv.cpatake.boo.ico",
     "slug": "club-penguin-atake-tv",
     "status": "down",
-    "uptime": "96.41%",
-    "uptimeDay": "74.79%",
-    "uptimeWeek": "93.67%",
-    "uptimeMonth": "95.16%",
-    "uptimeYear": "97.81%",
+    "uptime": "96.40%",
+    "uptimeDay": "70.48%",
+    "uptimeWeek": "93.06%",
+    "uptimeMonth": "95.02%",
+    "uptimeYear": "97.80%",
     "time": 227,
     "timeDay": 77,
     "timeWeek": 175,
@@ -851,7 +851,7 @@
       "2026-12-11": 215,
       "2026-12-18": 275,
       "2026-12-20": 361,
-      "2026-12-21": 2
+      "2026-12-21": 64
     }
   },
   {
@@ -860,11 +860,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/wss.cpatake.boo.ico",
     "slug": "club-penguin-atake-websockets",
     "status": "down",
-    "uptime": "93.80%",
-    "uptimeDay": "74.81%",
-    "uptimeWeek": "56.34%",
-    "uptimeMonth": "85.41%",
-    "uptimeYear": "93.80%",
+    "uptime": "93.78%",
+    "uptimeDay": "70.51%",
+    "uptimeWeek": "55.73%",
+    "uptimeMonth": "85.27%",
+    "uptimeYear": "93.78%",
     "time": 542,
     "timeDay": 136,
     "timeWeek": 191,
@@ -893,7 +893,7 @@
       "2026-12-18": 1440,
       "2026-12-17": 1380,
       "2026-12-20": 361,
-      "2026-12-21": 2
+      "2026-12-21": 64
     }
   },
   {
@@ -1006,11 +1006,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/ep.cpatake.boo.ico",
     "slug": "club-penguin-atake-experimental-penguins",
     "status": "down",
-    "uptime": "98.07%",
-    "uptimeDay": "74.83%",
-    "uptimeWeek": "93.68%",
-    "uptimeMonth": "95.17%",
-    "uptimeYear": "97.68%",
+    "uptime": "98.06%",
+    "uptimeDay": "70.53%",
+    "uptimeWeek": "93.06%",
+    "uptimeMonth": "95.02%",
+    "uptimeYear": "97.67%",
     "time": 580,
     "timeDay": 88,
     "timeWeek": 184,
@@ -1043,7 +1043,7 @@
       "2026-12-11": 214,
       "2026-12-18": 275,
       "2026-12-20": 361,
-      "2026-12-21": 2
+      "2026-12-21": 64
     }
   },
   {
@@ -1053,10 +1053,10 @@
     "slug": "club-penguin-atake-penguin-chat",
     "status": "down",
     "uptime": "97.66%",
-    "uptimeDay": "74.86%",
-    "uptimeWeek": "93.69%",
-    "uptimeMonth": "95.17%",
-    "uptimeYear": "97.69%",
+    "uptimeDay": "70.55%",
+    "uptimeWeek": "93.07%",
+    "uptimeMonth": "95.03%",
+    "uptimeYear": "97.68%",
     "time": 602,
     "timeDay": 74,
     "timeWeek": 244,
@@ -1088,7 +1088,7 @@
       "2026-12-11": 214,
       "2026-12-18": 274,
       "2026-12-20": 361,
-      "2026-12-21": 2
+      "2026-12-21": 63
     }
   },
   {
@@ -1097,11 +1097,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/pc3.cpatake.boo.ico",
     "slug": "club-penguin-atake-penguin-chat-3",
     "status": "down",
-    "uptime": "98.07%",
-    "uptimeDay": "74.88%",
-    "uptimeWeek": "93.69%",
-    "uptimeMonth": "95.17%",
-    "uptimeYear": "97.70%",
+    "uptime": "98.06%",
+    "uptimeDay": "70.58%",
+    "uptimeWeek": "93.08%",
+    "uptimeMonth": "95.03%",
+    "uptimeYear": "97.68%",
     "time": 511,
     "timeDay": 92,
     "timeWeek": 200,
@@ -1133,7 +1133,7 @@
       "2026-12-11": 213,
       "2026-12-18": 274,
       "2026-12-20": 360,
-      "2026-12-21": 1
+      "2026-12-21": 63
     }
   }
 ]
