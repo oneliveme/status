@@ -7,17 +7,10 @@ sites:
     url: https://www.onelive.me/
   - name: Help Desk
     url: https://www.onelive.me/help/
-  - name: Protected
-    url: https://protected.fullmoon.dev/
-    expectedStatusCodes:
-      - 200
-      - 401
   - name: One Live Developer Centre
     url: https://dev.live.net.co/
   - name: One Live ID Service
     url: https://id.live.net.co/
-  - name: Online Live Service API
-    url: https://ols.live.net.co/info
   - name: One Live Network
     url: https://sup.live.net.co/
   - name: One Live Profile
@@ -66,10 +59,10 @@ sites:
     url: https://as3.cpatake.boo/
     headers:
       - "User-Agent: ClubPenguinAtakeApp/STATUSCHECK"
-  - name: Club Penguin Atake - App
-    url: https://app.cpatake.boo/
-    headers:
-      - "User-Agent: ClubPenguinAtakeApp/STATUSCHECK"
+  - name: Club Penguin Atake - Play
+    url: https://play.cpatake.boo/
+  - name: Club Penguin Atake - Passport
+    url: https://passport.cpatake.boo/
   - name: Club Penguin Atake TV
     url: https://tv.cpatake.boo/
     headers:
